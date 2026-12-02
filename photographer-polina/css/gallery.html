@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Галерея</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Галерея</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="about.html">Обо мне</a></li>
+                <li><a href="gallery.html">Галерея</a></li>
+                <li><a href="contacts.html">Контакты</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <p>Нажмите на фото, чтобы увеличить</p>
+        <section>
+            <h2>Город</h2>
+            <div class="gallery-grid">
+                <img src="Frame 1 (2).png" alt="Фото города 1" onclick="enlarge(this)">
+            </div>
+        </section>
+        <section>
+            <h2>Природа</h2>
+            <div class="gallery-grid">
+                <img src="Frame 1 (5).png" alt="Фото природы 1" onclick="enlarge(this)">
+                <img src="Frame 1 (6).png" alt="Фото природы 2" onclick="enlarge(this)">
+            </div>
+        </section>
+        <section>
+            <h2>Люди</h2>
+            <div class="gallery-grid">
+                <img src="Frame 1 (7).png" alt="Фото людей 1" onclick="enlarge(this)">
+                <img src="Frame 1 (8).png" alt="Фото людей 2" onclick="enlarge(this)">
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2026 Полина</p>
+    </footer>
+    <script>
+        function enlarge(img) {
+            window.open(img.src, '_blank');
+        }
+    </script>
+</body>
+</html>
